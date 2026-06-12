@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Side Quests</string>
+    <string name="health_permissions_rationale">Side Quests reads your step count and workout sessions from Health Connect to verify challenge progress. We do not sell or share your health data.</string>
+</resources>
